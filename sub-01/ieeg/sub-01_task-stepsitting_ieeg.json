@@ -1,0 +1,34 @@
+{
+  "TaskName": "stepsitting",
+  "TaskDescription": "Stepping in place while seated, synchronised to the heel strikes of a walking cartoon man shown in a looped video (one right and one left step per 2 s cycle), in repeated blocks of ~40 s; in soundOn blocks a metronome sound marked each video heel strike (Description.txt; Fischer et al. 2018).",
+  "Instructions": "Step onto the left and right plates with the left and right foot in synchrony with the footsteps of the man in the video, as precisely as possible.",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "HighPass": {
+      "CutoffHz": 1,
+      "Description": "1 Hz high-pass by the authors (Description.txt)"
+    },
+    "Rereferencing": {
+      "Description": "bipolar: difference of neighbouring monopolar contacts (non-neighbouring where a contact was flat)"
+    },
+    "Resampling": {
+      "Description": "recorded at 2048 Hz (Fischer et al. 2018), released at 1000 Hz"
+    }
+  },
+  "HardwareFilters": "n/a",
+  "iEEGReference": "bipolar (neighbouring contacts of the same lead); monopolar recordings used a common reference (Cambium record), 'common average reference' in Fischer et al. 2018",
+  "iEEGGround": "wrist (Cambium record)",
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti",
+  "ElectrodeManufacturer": "Medtronic",
+  "ElectrodeManufacturersModelName": "3389",
+  "iEEGPlacementScheme": "bilateral STN DBS leads, externalised 3-7 days after surgery",
+  "RecordingType": "continuous",
+  "RecordingDuration": 336.683,
+  "DBSChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "ElectricalStimulation": false
+}

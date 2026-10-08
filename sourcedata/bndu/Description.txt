@@ -1,0 +1,62 @@
+Behavioural paradigm 
+
+(See also Fischer et al., JNeurosci, 2018):
+
+Patients were seated in a chair in front of a laptop and two pressure sensors were placed on the floor such that their feet could comfortably reach them. 
+The laptop displayed a video of a walking cartoon man, which was looped after one walk cycle (i.e., 1 right and left step, separated by 1 s) such that the 
+man was walking in place. Patients were instructed to step onto the leftmost and rightmost plate with their left and right foot, respectively, in synchrony 
+with the footsteps of the man in the video while resting their arms on their lap. They were asked to synchronize their steps with the steps in the video 
+as precisely as possible. The contralateral foot was lifted shortly after each heel strike, resulting in a brief period of double support, which also exists 
+during upright walking.
+
+In one condition, patients were stepping while sitting and had to rely on the video only (soundOff). In a second condition (soundOn), a metronome
+sound was provided at the time of each heel strike displayed in the video and thus could provide additional information about the timing
+of heel strikes via the auditory system. Information on whether the sound was ON or OFF is in Data.evts.steps.soundOn.
+
+A MATLAB script (plot_beta_power.m) to plot the beta power average for left and right STN activity aligned to the right heel strike is also provided. 
+
+
+================
+
+Data description
+
+The data are in Matlab format. Each file contains one data structure called ‘Data’ with fields listed as follows:
+
+Outliers (either behavioural outliers, such as large errors in synchronizing to the video, or electrophysiological artefacts) have mostly been removed after visual inspection 
+(resulting in gaps between consecutive heel strikes in some stepping sequences) or tagged in a vector (Data.evts.steps.outlier). 
+We would generally not recommend to analyse power in frequencies < 10 Hz in these data, as power in this range is more prone to artefacts. 
+
+=====
+Data.bestChannels  % e.g. {‘L2L3’, ‘R3R4’} 
+% Channels with the highest 20-30 Hz step-related power modulation: Left hemisphere channel (L*L*), right hemisphere channel (R*R*)
+
+=====
+Data.LFP
+% This contains the actual LFP recordings, 1 Hz high-pass filtered, please note that the total number of bipolar LFPs varied across subjects. This is because 
+different DBS systems were used in the patients. Standard quadrupolar electrodes resulted in 3 bipolar recordings on each side; whereas octopolar electrodes 
+(with either directional or cylindrical contacts) will allow to have 7 bipolar recordings in each side. 
+
+Data.LFP.samplingRate = 1000; % Hz
+Data.LFP.L1L2 % 1*nr. of samples vector [double] 
+Data.LFP.L2L3
+Data.LFP.L3L4
+Data.LFP.R1R2
+% etc., the numbers can go up to ‘L7L8’ if Boston electrodes were used
+
+=====
+Data.evts.steps
+% Data.evts contains information about the triggers coding for the heel strikes and the visual cues in the video
+Data.evts.steps.times   % [double] the time of each heel strike in seconds
+Data.evts.steps.right   % [logical] 1 = right heel strike, 0 = left heel strike
+Data.evts.steps.outlier % [logical] if == 1 exclude these steps, as they coincide with artefacts
+Data.evts.steps.blockNr % [double] stepping was recorded in repeated blocks of ~40s
+Data.evts.steps.soundOn % [logical] if == 1, an auditory cue, like a metronome, was played
+                                             with each heelstrike in the video
+
+=====											 
+Data.evts.cuesVideoSteps
+% Information about the visual cues provided in the video (i.e. timing of the heel strikes of the cartoon man). The fields have the same meaning as in Data.evts.steps. 
+Data.evts.cuesVideoSteps.times   % [double]
+Data.evts.cuesVideoSteps.right   % [logical]
+Data.evts.cuesVideoSteps.outlier % [logical]
+Data.evts.cuesVideoSteps.blockNr % [double]

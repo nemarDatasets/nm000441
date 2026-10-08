@@ -1,0 +1,14 @@
+participant_id	source_id	age	sex	handedness	diagnosis	updrs3_off	updrs3_on	disease_duration	main_symptom	ledd	dbs_lead
+sub-01	P1	62	M	R	Parkinson's disease	27	4	12	FOG	955	Medtronic 3389
+sub-02	P2	60	M	R	Parkinson's disease	52	30	8	FOG	1282	Medtronic 3389
+sub-03	P3	59	M	R	Parkinson's disease	53	18	7	Tremor, bradykinesia, dyskinesia	1195	Boston Scientific DB-2202
+sub-04	P4	64	F	R	Parkinson's disease	66	36	16	Rigidity, tremor, FOG	1628	Boston Scientific DB-2202
+sub-05	P5	59	M	R	Parkinson's disease	36	8	14	Fluctuations, tremor	1062	Medtronic 3389
+sub-06	P6	56	M	L	Parkinson's disease	42	26	7	Fluctuations, dyskinesia	1365	Medtronic 3389
+sub-07	P7	62	M	R	Parkinson's disease	59	15	12	Tremor, rigidity, dyskinesia, mild FOG	1000	Medtronic 3389
+sub-08	P8	71	M	R	Parkinson's disease	36	18	15	Tremor, FOG	785	Boston Scientific DB-2201
+sub-09	P9	61	M	R	Parkinson's disease	33	11	9	Rigidity	1293	Medtronic 3389
+sub-10	P10	57	M	R	Parkinson's disease	49	18	12	Tremor, FOG	1881	Boston Scientific DB-2201
+sub-11	P11	59	M	R	Parkinson's disease	28	8	10	Tremor, mild FOG	1010	Boston Scientific DB-2201
+sub-12	P12	59	M	R	Parkinson's disease	23	6	22	Fluctuations, mild FOG	1658	Medtronic 3389
+sub-13	P13	65	M	R	Parkinson's disease	16	8	8	Tremor	1434	Medtronic 3389

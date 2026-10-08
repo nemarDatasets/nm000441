@@ -1,0 +1,50 @@
+{
+  "Name": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018; derivative, bipolar, 1000 Hz)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-SA-4.0",
+  "Authors": [
+    "Petra Fischer",
+    "Peter Brown",
+    "Huiling Tan"
+  ],
+  "Acknowledgements": "Data collected and shared by the MRC Brain Network Dynamics Unit, University of Oxford (Tan Group).",
+  "HowToAcknowledge": "Cite the dataset (Fischer P, Brown P, Tan H. University of Oxford, 2019, doi:10.5287/bodleian:M81wpxae8) and Fischer P, et al. (2018) Alternating Modulation of Subthalamic Nucleus Beta Oscillations during Stepping. J Neurosci 38(22):5111-5121, doi:10.1523/JNEUROSCI.3596-17.2018.",
+  "Funding": [
+    "Medical Research Council (MR/P012272/1, MC_UU_12024/1)",
+    "Parkinson's UK",
+    "The Monument Trust"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5287/bodleian:M81wpxae8",
+    "https://doi.org/10.1523/JNEUROSCI.3596-17.2018",
+    "Tan H, Fischer P, Shah SA, Vidaurre D, Woolrich M, Brown P (2018). Decoding Movement States in Stepping Cycles Based on Subthalamic LFPs in Parkinsonian Patients. Conf Proc IEEE Eng Med Biol Soc 2018:1384-1387.",
+    "https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place"
+  ],
+  "Keywords": [
+    "subthalamic nucleus",
+    "local field potential",
+    "beta oscillations",
+    "stepping",
+    "gait",
+    "Parkinson's disease",
+    "deep brain stimulation"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5287/bodleian:M81wpxae8",
+      "URL": "https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place",
+      "Version": "2019 release (STN_LFPs_Stepping.zip)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' processing",
+      "Description": "TMSi Porti monopolar recordings at 2048 Hz re-referenced to bipolar neighbouring-contact pairs, 1 Hz high-pass filtered and released at 1000 Hz; artefact-contaminated bipolar channels excluded; outlier steps removed or tagged (Description.txt; Fischer et al. 2018)."
+    },
+    {
+      "Name": "b3w12_convert_stepping.py",
+      "Description": "Repackaging to BrainVision float32 µV with values unchanged; heel-strike and video-cue events with block, outlier and soundOn columns; code in code/."
+    }
+  ]
+}

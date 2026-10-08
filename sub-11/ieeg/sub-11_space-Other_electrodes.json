@@ -1,0 +1,15 @@
+{
+  "SpatialReference": "none: no electrode coordinates are included in the source release (x, y, z = n/a)",
+  "hemisphere": {
+    "Description": "Hemisphere of the lead (L/R from the release channel names)"
+  },
+  "region_stated": {
+    "Description": "Target nucleus stated by the source; no coordinates are released"
+  },
+  "manufacturer": {
+    "Description": "Lead manufacturer, Fischer et al. 2018 Table 1"
+  },
+  "model": {
+    "Description": "Lead model, Fischer et al. 2018 Table 1"
+  }
+}

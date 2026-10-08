@@ -1,0 +1,5 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	group	status	status_description	description
+L3L4	DBS	µV	1.0	n/a	1000.0	left STN	good	n/a	STN LFP bipolar L3-L4 (left hemisphere), computed by the authors from monopolar contacts
+L5L6	DBS	µV	1.0	n/a	1000.0	left STN	good	n/a	STN LFP bipolar L5-L6 (left hemisphere), computed by the authors from monopolar contacts
+L7L8	DBS	µV	1.0	n/a	1000.0	left STN	good	n/a	STN LFP bipolar L7-L8 (left hemisphere), computed by the authors from monopolar contacts; release bestChannels (highest 20-30 Hz step-related modulation)
+R2R3	DBS	µV	1.0	n/a	1000.0	right STN	good	n/a	STN LFP bipolar R2-R3 (right hemisphere), computed by the authors from monopolar contacts; release bestChannels (highest 20-30 Hz step-related modulation)

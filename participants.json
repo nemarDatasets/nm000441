@@ -1,0 +1,46 @@
+{
+  "source_id": {
+    "Description": "Patient id in the release file names (P<n>) = ID in Fischer et al. 2018 Table 1"
+  },
+  "age": {
+    "Description": "Age (Fischer et al. 2018 Table 1)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex (Table 1)",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "handedness": {
+    "Description": "Dominant hand (Table 1)",
+    "Levels": {
+      "R": "right",
+      "L": "left"
+    }
+  },
+  "diagnosis": {
+    "Description": "Parkinson's disease (record)"
+  },
+  "updrs3_off": {
+    "Description": "UPDRS-III OFF levodopa, obtained preoperatively, not at the recording (Table 1)"
+  },
+  "updrs3_on": {
+    "Description": "UPDRS-III ON levodopa, obtained preoperatively (Table 1)"
+  },
+  "disease_duration": {
+    "Description": "Disease duration (Table 1)",
+    "Units": "year"
+  },
+  "main_symptom": {
+    "Description": "Main symptom (Table 1; FOG = freezing of gait)"
+  },
+  "ledd": {
+    "Description": "Levodopa equivalent dose (Table 1; Tomlinson et al. 2010)",
+    "Units": "mg/day"
+  },
+  "dbs_lead": {
+    "Description": "DBS lead model (Table 1)"
+  }
+}

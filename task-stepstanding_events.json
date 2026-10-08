@@ -1,0 +1,31 @@
+{
+  "trial_type": {
+    "Description": "Event type",
+    "Levels": {
+      "heel_strike_right": "patient's right heel strike (Data.evts.steps, right=1; foot pedals or force plates)",
+      "heel_strike_left": "patient's left heel strike (Data.evts.steps, right=0)",
+      "video_cue_right": "right heel strike of the cartoon man in the video (Data.evts.cuesVideoSteps, right=1; light-sensor trigger)",
+      "video_cue_left": "left heel strike of the cartoon man in the video (Data.evts.cuesVideoSteps, right=0)"
+    }
+  },
+  "sample": {
+    "Description": "round(onset x 1000), 0-based"
+  },
+  "block": {
+    "Description": "Data.evts.*.blockNr: stepping block (~40 s each); n/a where the release has NaN"
+  },
+  "outlier": {
+    "Description": "Data.evts.*.outlier: 1 = exclude (coincides with artefacts), as tagged by the authors",
+    "Levels": {
+      "0": "keep",
+      "1": "outlier"
+    }
+  },
+  "sound_on": {
+    "Description": "Data.evts.steps.soundOn: 1 = metronome sound with each video heel strike; n/a for video cues",
+    "Levels": {
+      "0": "sound off",
+      "1": "sound on"
+    }
+  }
+}
