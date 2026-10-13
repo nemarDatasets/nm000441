@@ -15,6 +15,9 @@
     "Parkinson's UK",
     "The Monument Trust"
   ],
+  "EthicsApprovals": [
+    "The study was approved by the local ethics committee and patients gave informed written consent before the recording."
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5287/bodleian:M81wpxae8",
     "https://doi.org/10.1523/JNEUROSCI.3596-17.2018",
