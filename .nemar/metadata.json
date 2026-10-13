@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018; derivative, bipolar, 1000 Hz)",
+  "description": "Bipolar subthalamic nucleus local field potentials from 13 patients with Parkinson's disease, recorded a few days after DBS surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with or without a metronome sound. This derivative repackages the authors' released 1000 Hz bipolar signals into BIDS with heel-strike and video-cue events.",
+  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist). The authors derived bipolar signals from neighbouring contacts, high-pass filtered them at 1 Hz and released them at 1000 Hz, excluding channels with strong artefacts. Heel strikes were recorded with foot pedals or force plates.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Petra Fischer": {
       "orcid": "0000-0001-5585-8977"
@@ -12,6 +17,33 @@
       "orcid": "0000-0001-8038-3029"
     }
   },
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Parkinson's disease"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "stepping"
+    },
+    {
+      "term": "gait"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5287/bodleian:M81wpxae8",
@@ -50,14 +82,11 @@
       "award_number": "MC_UU_12024/1"
     }
   ],
-  "title": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018; derivative, bipolar, 1000 Hz)",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "496 MB (49 files)"
   ],
@@ -70,38 +99,8 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Subthalamic nucleus local field potentials from 13 patients with Parkinson's disease, recorded a few days after DBS surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with or without a metronome sound. This derivative provides bipolar LFP signals at 1000 Hz in BIDS format, together with heel-strike and video-cue events.",
-  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist). The authors derived bipolar signals from neighbouring contacts, high-pass filtered them at 1 Hz and released them at 1000 Hz, excluding artefact-contaminated channels. Heel strikes were recorded with foot pedals or force plates. The values were repackaged unchanged into BrainVision float32 µV format.",
-  "keywords": [
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "stepping"
-    },
-    {
-      "term": "gait"
-    }
-  ],
-  "source_hash": "0fa198f013ec7c1abb28deae366c96effed6cb9fb50ff942ebe6f83f03bb31d5"
+  "source_hash": "aee27d022ec563d874f9502b808a1cb50eb92d1b56786db83d9cab8ff1bf6596"
 }
