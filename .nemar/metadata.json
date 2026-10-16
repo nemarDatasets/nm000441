@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018; derivative, bipolar, 1000 Hz)",
-  "description": "Bipolar subthalamic nucleus local field potentials from 13 patients with Parkinson's disease, recorded a few days after DBS surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with or without a metronome sound. This derivative repackages the authors' released 1000 Hz bipolar signals into BIDS with heel-strike and video-cue events.",
-  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist). The authors derived bipolar signals from neighbouring contacts, high-pass filtered them at 1 Hz and released them at 1000 Hz, excluding channels with strong artefacts. Heel strikes were recorded with foot pedals or force plates.",
+  "title": "Fischer-2018-alternating-10.1523/jneurosci.3596-17.2018",
+  "description": "Bipolar local field potentials from the subthalamic nucleus of 13 patients with Parkinson's disease, recorded a few days after DBS surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with or without a metronome sound. This derivative BIDS repackaging includes heel-strike and video-cue events, channel and electrode metadata, and clinical participant information.",
+  "methods_description": "Monopolar STN LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist). The authors derived bipolar signals from neighbouring contacts, high-pass filtered them at 1 Hz and released them at 1000 Hz. Channels with strong artefacts were excluded. Heel strikes were recorded with foot pedals or force plates. The values were repackaged unchanged into BrainVision format.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "Parkinson's disease"
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -102,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "aee27d022ec563d874f9502b808a1cb50eb92d1b56786db83d9cab8ff1bf6596"
+  "source_hash": "ffdaa38ae2d7bd8d2e8a54a52cc46a9a43da0c73b85e0cda69cb898b074c2238"
 }
