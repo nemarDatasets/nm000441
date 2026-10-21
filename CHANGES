@@ -1,2 +1,5 @@
+1.0.1 2026-10-21
+  - README: exact-zero spans listed per recording (sub-07 stepsitting, sub-12 stepsitting and stepstanding), checked identical in the released .mat files; observation that the affected channels are bounded at +/-50 uV.
+
 1.0.0 2026-10-08
   - Repackaging of Cambium doi:10.5287/bodleian:M81wpxae8 (derivative) for NEMAR.
