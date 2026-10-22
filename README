@@ -39,7 +39,7 @@ sourcedata/bndu/.
   summed over channels), sub-12 stepsitting (21 spans in 5 of 5 channels, 4.5 s) and sub-12 stepstanding (8 spans in 2 of 5
   channels, 2.3 s); counts and durations per channel are in channels.tsv (status_description). They are identical, span for
   span, in the released .mat files. Outside the spans these 12 channels stay within +/-50 µV (max 49.75-50.00 µV), and 80 of
-  the 85 spans not at the file start begin right after a sample of 45-50 µV, while 33 of the 79 channels in the other 13
+  the 90 spans not at the file start begin right after a sample of 45-50 µV, while 33 of the 79 channels in the other 13
   recordings exceed 50 µV (up to 371 µV). This suggests the authors set stretches beyond +/-50 µV to zero; the release does
   not document it.
 - events.tsv: patient heel strikes (`heel_strike_right/left`) and video heel-strike cues (`video_cue_right/left`), with the
