@@ -42,9 +42,13 @@ commercial use). Only the data owners can reconcile the MRC BNDU page with it.
 - Channels: bipolar STN LFPs (type DBS, µV), labelled as released (e.g. L1L2 = left contacts 1 and 2; L1L3, L3L6, R5R6 where
   a contact in between was flat). Release `bestChannels` (highest 20-30 Hz step-related modulation) are marked in
   channels.tsv. Units: Description.txt does not state them; Fischer et al. (2018) report these signals in µV.
-- Exact-zero spans of at least 50 samples, as released (probably artefact handling by the authors), occur in sub-07, sub-12;
-  counts and durations per channel are in channels.tsv (status_description). The affected channels also have values bounded
-  at about +/-50 µV.
+- Exact-zero spans of at least 50 samples occur in three recordings: sub-07 stepsitting (63 spans in 5 of 6 channels, 83.1 s
+  summed over channels), sub-12 stepsitting (21 spans in 5 of 5 channels, 4.5 s) and sub-12 stepstanding (8 spans in 2 of 5
+  channels, 2.3 s); counts and durations per channel are in channels.tsv (status_description). They are identical, span for
+  span, in the released .mat files. Outside the spans these 12 channels stay within +/-50 µV (max 49.75-50.00 µV), and 80 of
+  the 90 spans not at the file start begin right after a sample of 45-50 µV, while 33 of the 79 channels in the other 13
+  recordings exceed 50 µV (up to 371 µV). This suggests the authors set stretches beyond +/-50 µV to zero; the release does
+  not document it.
 - events.tsv: patient heel strikes (`heel_strike_right/left`) and video heel-strike cues (`video_cue_right/left`), with the
   release's block number, outlier tag (1 = exclude) and soundOn flag. The authors advise against analysing power below 10 Hz
   (more prone to artefacts).
