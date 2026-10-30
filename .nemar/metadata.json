@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer-2018-alternating-10.1523/jneurosci.3596-17.2018)",
-  "description": "Bipolar local field potentials from the subthalamic nucleus of 13 patients with Parkinson's disease, recorded a few days after deep brain stimulation surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking figure, with or without a metronome sound. The derivative dataset repackages the authors' released 1000 Hz signals in BIDS format, with heel-strike and video-cue events.",
-  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier, then converted to bipolar signals from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates. Channels with strong artefacts were excluded by the original authors.",
+  "description": "Local field potentials from the subthalamic nucleus of 13 patients with Parkinson's disease, recorded a few days after deep brain stimulation surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with a metronome sound marking heel strikes in some blocks. This derivative release repackages the authors' bipolar, 1 Hz high-pass filtered signals at 1000 Hz in BIDS/BrainVision format, with heel-strike and video-cue events.",
+  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist). Bipolar signals were derived from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates. Channels with strong artefacts were excluded by the authors.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,12 +19,10 @@
   },
   "keywords": [
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     },
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "Parkinson Disease",
@@ -97,6 +95,7 @@
     ".json",
     ".m",
     ".mat",
+    ".md",
     ".py",
     ".tsv",
     ".txt",
@@ -104,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0ac0f199e1694e2748205d58260ce5a5cd12701b0336c2585770a92421e7862b"
+  "source_hash": "aca18ff1386277f868a1c08ac41915660fb6d210fdc5e65a1804b26933d89e67"
 }
