@@ -232,9 +232,16 @@ The values are repackaged unchanged.
 - Funding (record): Medical Research Council (MR/P012272/1, MC_UU_12024/1), Parkinson's UK, The Monument Trust.
 
 ## Licence
-CC BY-NC-SA 4.0. The Cambium record page and its download form state CC BY-SA 4.0, but the License.txt inside the released zip
-is the CC BY-NC-SA 4.0 legal code. We apply the more restrictive of the two (BY-NC-SA). The release's License.txt is in
-sourcedata/bndu/.
+CC BY-NC-SA 4.0. The sources disagree (checked Oct 2026):
+- License.txt inside the released zip (copy in sourcedata/bndu/) is the CC BY-NC-SA 4.0 legal code; its first line reads
+  "Attribution-NonCommercial-ShareAlike 4.0 International".
+- The archive record that the DOI resolves to (Oxford University Research Archive, doi:10.5287/bodleian:M81wpxae8) states under
+  "Terms of use": "Licence: CC Attribution-NonCommercial-ShareAlike (CC BY-NC-SA)"; its DataCite metadata gives the
+  rights as "Bespoke licence" with the URI https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt.
+- The MRC BNDU data-sharing page of the dataset (https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place) states under "Terms":
+  "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)".
+We apply CC BY-NC-SA 4.0, the licence of the released files and of the archive record (and the more restrictive one: no
+commercial use). Only the data owners can reconcile the MRC BNDU page with it.
 
 ## Contents
 - {len(subs)} patients (`sub-01`..`sub-13` = release P1..P13), {len(rep['recordings'])} recordings, {hrs:.2f} h at 1000 Hz:
