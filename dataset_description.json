@@ -1,8 +1,8 @@
 {
-  "Name": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer-2018-alternating-10.1523/jneurosci.3596-17.2018)",
+  "Name": "STN LFPs from Parkinson's disease patients during stepping in place",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-NC-SA-4.0",
   "Authors": [
     "Petra Fischer",

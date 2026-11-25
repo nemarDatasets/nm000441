@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'STN LFPs from Parkinson's disease patients during stepping in place'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.1 2026-10-21
   - README: exact-zero spans listed per recording (sub-07 stepsitting, sub-12 stepsitting and stepstanding), checked identical in the released .mat files; observation that the affected channels are bounded at +/-50 uV.
 
