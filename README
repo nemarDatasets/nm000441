@@ -11,6 +11,11 @@ wrist), built bipolar signals from neighbouring contacts, high-pass filtered the
 Channels with strong artefacts were excluded by the authors, so the number of bipolar channels differs between patients.
 The values are repackaged unchanged.
 
+
+## Citation and contact
+
+Petra Fischer, Peter Brown, Huiling Tan. "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018) - DERIVATIVE". https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - Fischer P, Brown P, Tan H. "STN LFPs from Parkinson's patients during stepping in place". University of Oxford (MRC Brain
   Network Dynamics Unit data sharing platform), 2019. doi:10.5287/bodleian:M81wpxae8
@@ -74,3 +79,12 @@ No names, hospital identifiers or recording dates are in the release.
 The study was approved by the local ethics committee and patients gave informed written consent before the recording.
 
 Source (verbatim, Participants, UK cohort): Fischer P et al. (2018), Alternating modulation of subthalamic nucleus beta oscillations during stepping, J Neurosci, doi:10.1523/JNEUROSCI.3596-17.2018 (PMC5977446; the paper cited by the source Description.txt: Fischer et al., JNeurosci, 2018).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the local ethics committee and patients gave informed written consent before the recording..
+
+## At a glance
+
+- 13 participant(s); task(s): stepsitting, stepstanding (conversion is signal-identical; details in Conversion below).
