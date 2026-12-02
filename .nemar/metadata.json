@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "STN LFPs from Parkinson's disease patients during stepping in place",
-  "description": "Bipolar local field potentials from the subthalamic nucleus of 13 patients with Parkinson's disease, recorded a few days after deep brain stimulation surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, sometimes with a metronome sound. This BIDS derivative repackages the authors' released data with heel-strike and video-cue events, channel metadata and participant clinical information.",
-  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist). Bipolar signals were derived from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates, and channels with strong artefacts were excluded by the authors.",
+  "title": "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018) - DERIVATIVE",
+  "description": "Subthalamic nucleus local field potentials recorded from 13 patients with Parkinson's disease a few days after deep brain stimulation surgery, while they stepped in place seated (three also standing) in time with a walking cartoon video, sometimes with a metronome sound. The dataset is a signal-identical BIDS repackaging of the authors' released bipolar, 1 Hz high-pass filtered signals at 1000 Hz, with heel-strike and video-cue events. It supports study of beta-oscillation modulation during stepping and decoding of movement states.",
+  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier from externalised DBS leads, a few days after surgery. Bipolar signals were derived from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates, and patients synchronised steps to a looped walking-cartoon video.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,10 +27,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "Parkinson's disease"
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "deep brain stimulation"
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
       "term": "beta oscillations"
@@ -101,5 +105,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a26655419964ce86665b4c40c686c99d28f075dc601f675e57b705b88aa8092d"
+  "source_hash": "f8a1bc9d5d1da5bf9c3bb04f7be6c5899affc3ddac3f968271605ea0c9516af9"
 }
