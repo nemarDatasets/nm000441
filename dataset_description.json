@@ -50,5 +50,6 @@
       "Name": "b3w12_convert_stepping.py",
       "Description": "Repackaging to BrainVision float32 µV with values unchanged; heel-strike and video-cue events with block, outlier and soundOn columns; code in code/."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000441"
 }
