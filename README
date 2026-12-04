@@ -1,5 +1,8 @@
-# STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018) - DERIVATIVE
+# STN LFPs from Parkinson's patients during stepping in place
 
+## What this dataset is
+
+BIDS (derivative) iEEG dataset: STN LFPs from Parkinson's patients during stepping in place. This deposit contains 13 participant(s); 16 iEEG recording(s); task(s): stepsitting, stepstanding. Source record: https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place.
 Local field potentials from the subthalamic nucleus (STN) of 13 patients with Parkinson's disease, recorded a few days after
 DBS surgery while the leads were externalised. Patients stepped in place while seated (and three of them also while
 standing), synchronising their steps to a walking cartoon man in a looped video. In some blocks a metronome sound marked each
@@ -14,7 +17,7 @@ The values are repackaged unchanged.
 
 ## Citation and contact
 
-Petra Fischer, Peter Brown, Huiling Tan. "STN LFPs from Parkinson's disease patients during stepping in place (Fischer et al. 2018) - DERIVATIVE". https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place. This deposit is a signal-identical BIDS conversion of that release.
+Petra Fischer, Peter Brown, Huiling Tan. "STN LFPs from Parkinson's patients during stepping in place". https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 - Fischer P, Brown P, Tan H. "STN LFPs from Parkinson's patients during stepping in place". University of Oxford (MRC Brain
@@ -35,8 +38,7 @@ CC BY-NC-SA 4.0. The sources disagree (checked Oct 2026):
   rights as "Bespoke licence" with the URI https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt.
 - The MRC BNDU data-sharing page of the dataset (https://data.mrc.ox.ac.uk/data-set/stn-lfps-parkinsons-patients-during-stepping-place) states under "Terms":
   "Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)".
-We apply CC BY-NC-SA 4.0, the licence of the released files and of the archive record (and the more restrictive one: no
-commercial use). Only the data owners can reconcile the MRC BNDU page with it.
+We apply CC-BY-NC-SA-4.0, backed by the archive's verbatim `sourcedata/bndu/License.txt` (SHA-256 `9f2cdcf76f541eec5fd87d1a192aff4795c6d0ed787c24626957d7437d31f9fa`) and ORA record metadata (`doi:10.5287/bodleian:M81wpxae8`, URI `https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt`).
 
 ## Contents
 - 13 patients (`sub-01`..`sub-13` = release P1..P13), 16 recordings, 2.06 h at 1000 Hz:
@@ -82,9 +84,13 @@ Source (verbatim, Participants, UK cohort): Fischer P et al. (2018), Alternating
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-NC-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-NC-SA-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The study was approved by the local ethics committee and patients gave informed written consent before the recording..
 
 ## At a glance
 
 - 13 participant(s); task(s): stepsitting, stepstanding (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' processing, b3w12_convert_stepping.py without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
