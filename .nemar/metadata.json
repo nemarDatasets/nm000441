@@ -6,6 +6,28 @@
   "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier, then converted by the original authors to bipolar signals from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates. Strongly artefact-contaminated channels were excluded, and outlier steps were tagged.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "496.3 MB (49 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "4d7c87511fe7fdb5b3bb074a86153708a53921dda14d9386f9782e5459973036",
   "authors": {
     "Petra Fischer": {
       "orcid": "0000-0001-5585-8977"
@@ -83,27 +105,5 @@
       "funder_name": "Medical Research Council",
       "award_number": "MC_UU_12024/1"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "iEEG Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "sizes": [
-    "496 MB (49 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".m",
-    ".mat",
-    ".md",
-    ".py",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "4d7c87511fe7fdb5b3bb074a86153708a53921dda14d9386f9782e5459973036"
+  ]
 }
