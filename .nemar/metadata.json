@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STN LFPs from Parkinson's patients during stepping in place",
-  "description": "Local field potentials from the subthalamic nucleus of 13 patients with Parkinson's disease, recorded a few days after deep brain stimulation surgery while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with a metronome sound marking heel strikes in some blocks. This is a signal-identical BIDS iEEG conversion of the original release, with bipolar channels, heel-strike and video-cue events, and participant clinical information.",
-  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier (common reference, ground at the wrist), converted to bipolar signals from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates. Recordings were made 3-7 days after surgery while patients took their usual dopaminergic medication.",
+  "description": "Subthalamic nucleus local field potentials recorded from 13 patients with Parkinson's disease a few days after DBS surgery, while the leads were externalised. Patients stepped in place while seated (three also while standing), synchronising their steps to a looped video of a walking cartoon figure, with or without a metronome sound marking heel strikes. The BIDS iEEG derivative repackages the released bipolar signals unchanged and includes heel-strike and video-cue events.",
+  "methods_description": "Monopolar LFPs were recorded at 2048 Hz with a TMSi Porti amplifier, then converted by the original authors to bipolar signals from neighbouring contacts, high-pass filtered at 1 Hz and released at 1000 Hz. Heel strikes were recorded with foot pedals or force plates. Strongly artefact-contaminated channels were excluded, and outlier steps were tagged.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,15 +35,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
       "term": "beta oscillations"
     },
     {
       "term": "stepping"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     }
   ],
   "related_identifiers": [
